@@ -1,9 +1,5 @@
 # dcit201-assignment2-php-22494047
 
-**Name:** Letsukuma Michael Seyram  
-**Student ID:** 22494047  
-**Repository:** https://github.com/YOUR-USERNAME/dcit201-assignment2-php-22494047
-
 ## How to run
 
 Run these from the project root.
